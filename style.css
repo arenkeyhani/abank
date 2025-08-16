@@ -1,0 +1,76 @@
+@font-face {
+  font-family: vazir;
+  src: url(assets/font/Vazirmatn-Medium.ttf) format('truetype');
+}
+
+* {
+  font-family: vazir;
+  /* background-color: #f9f9f9; */
+
+}
+
+
+.logo-header {
+  width: 100px;
+  padding: 10px 20px;
+}
+
+.feature-section {
+  background: #1da463;
+  padding: 60px 0;
+
+}
+
+.feature-box {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 45px 50px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  height: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.feature-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background-color: #e6e6eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: #1da463;
+  position: absolute;
+  right: 40%;
+  top: -10%;
+
+
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #f9a825;
+  padding-top: 10px;
+}
+
+.liner {
+  width: 50px;
+  height: 3px;
+  background: #218f5a;
+  margin: 0 auto 15px;
+  position: sticky;
+  top: 21%;
+
+}
+
+.feature-text {
+  font-size: 20px;
+  line-height: 1.7;
+  color: #444;
+  padding-top: 20px;
+}
